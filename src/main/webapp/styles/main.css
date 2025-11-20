@@ -1,0 +1,70 @@
+/* File: style/main.css */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11pt;
+    margin: 20px;
+}
+
+h1 {
+    color: teal; /* Màu xanh tiêu đề */
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* --- ĐỊNH DẠNG BẢNG (QUAN TRỌNG) --- */
+table {
+    border-collapse: collapse; /* Gộp đường viền */
+    border: 1px solid black;
+    width: 700px; /* Độ rộng bảng */
+    margin-bottom: 20px;
+}
+
+th, td {
+    padding: 5px 10px;
+    border: 1px solid black; /* Kẻ khung đen cho từng ô */
+    vertical-align: middle;
+}
+
+th {
+    text-align: left;
+    background-color: #f0f0f0; /* Màu nền xám nhẹ cho tiêu đề cột */
+    font-weight: bold;
+}
+
+/* Căn chỉnh cột Số lượng (Cột 1) */
+td:nth-child(1) form {
+    display: flex;
+    align-items: center;
+    gap: 5px; /* Khoảng cách giữa ô nhập và nút Update */
+}
+
+/* Căn phải cho cột Giá (Cột 3) và Thành tiền (Cột 4) */
+td:nth-child(3), th:nth-child(3),
+td:nth-child(4), th:nth-child(4) {
+    text-align: right;
+    width: 80px;
+}
+
+/* Căn giữa cho cột Nút xóa (Cột 5) */
+td:nth-child(5) {
+    text-align: center;
+    width: 100px;
+}
+
+/* --- ĐỊNH DẠNG NÚT BẤM --- */
+input[type="submit"] {
+    background-color: #dddddd;
+    border: 1px solid #999;
+    padding: 2px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+input[type="submit"]:hover {
+    background-color: #cccccc;
+}
+
+/* Nút ở cuối trang */
+form[style="display: inline;"] {
+    margin-right: 10px;
+}
