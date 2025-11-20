@@ -1,0 +1,15 @@
+# Render service configuration (helpful when connecting this GitHub repository to Render)
+#
+# Note: You still need to connect your GitHub account in Render and create a new Web Service
+# pointing to this repository and branch. This file suggests a Docker-based service using the
+# existing `Dockerfile` in the repo root.
+
+services:
+  - name: btcart-cookie
+    type: web_service
+    env: docker
+    branch: main
+    dockerfilePath: Dockerfile
+    plan: free
+
+# If you prefer Render's `render.yaml` schema with `apiVersion`, you can adapt this file.
